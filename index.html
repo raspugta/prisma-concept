@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prisma Diagnostics &amp; Fetal Imaging Centre · Amritsar (Concept by Martizo Media)</title>
+  <meta name="description" content="Concept website by Martizo Media for Prisma Diagnostics & Fetal Imaging Centre, Batala Road, Amritsar.">
+  <!-- Concept / pitch build: keep it out of search results until the client approves it -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1fb6ad">
+  <link rel="icon" href="assets/img/prisma-logo.png" type="image/png">
+  <link rel="preload" href="assets/fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/", "lenis": "./vendor/lenis.mjs" } }
+  </script>
+  <script type="module" src="dust.js"></script>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <div class="loader" aria-hidden="true">
+    <svg viewBox="0 0 120 108"><path class="lt" d="M60 8 112 100H8Z"/><path class="lp" pathLength="1" d="M60 8 112 100H8Z"/></svg>
+    <b>0</b>
+  </div>
+  <canvas id="world" aria-hidden="true"></canvas>
+
+  <div class="ribbon">Concept website by <b>Martizo Media</b> for Prisma Diagnostics</div>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Prisma Diagnostics home">
+      <img src="assets/img/prisma-logo.png" alt="" width="46" height="46">
+      <span><b>Prisma Diagnostics</b><small>&amp; Fetal Imaging Centre</small></span>
+    </a>
+    <nav class="links" id="menu" aria-label="Main">
+      <a href="#services">Services</a><a href="#scan">3D/4D scan</a><a href="#journey">Pregnancy</a><a href="#doctors">Doctors</a><a href="#visit">Visit</a>
+    </nav>
+    <dust-button class="btn btn-ink" shader="dust/bevel" effect="hoverglow ripple" href="tel:+919115703666">Call 91157-03666</dust-button>
+    <button class="menu" aria-label="Menu" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="slot" data-slot="hero"></div>
+      <h1>Every heartbeat,<br>seen with clarity.</h1>
+      <div class="hero-foot">
+        <p>Fetal medicine, 3D/4D ultrasound, digital X-ray and ENT care on Batala Road, Amritsar, led by Dr. Ankush Malik and Dr. Rabia Malik.</p>
+        <div class="cta">
+          <dust-button class="btn btn-ink lg" shader="dust/bevel" effect="hoverglow ripple" href="tel:+919115703666">Book a scan</dust-button>
+          <dust-button class="btn btn-light lg" shader="dust/bevel" effect="hoverglow ripple" href="#services">See our services</dust-button>
+        </div>
+      </div>
+    </section>
+
+    <section class="act light" data-act="light">
+      <div class="stick">
+        <div class="light-copy"><h2>One clinic.<br>Six ways to see what’s going on.</h2><p>Ultrasound, X-ray, ENT and laboratory under one roof, so most of it can happen in one visit.</p></div>
+      </div>
+    </section>
+
+    <section class="act services" id="services" data-act="services">
+      <div class="stick">
+        <h2 class="sr">Services</h2>
+        <div class="slot grab" data-slot="services"></div>
+        <div class="panels">
+          <article class="panel"><h3>Fetal imaging &amp; medicine</h3><p>NT scan, Level II anomaly scan, growth and Colour Doppler studies by an FMF-UK certified fetal medicine specialist.</p></article>
+          <article class="panel"><h3>3D / 4D ultrasound</h3><p>Your baby’s face, expressions and movements, live on screen.</p></article>
+          <article class="panel"><h3>Women’s imaging</h3><p>3D TVS fibroid mapping and hysterosalpingography (HSG) for gynaecology and fertility care.</p></article>
+          <article class="panel"><h3>Digital <span class="nb">X-ray</span> &amp; IVP</h3><p>Digital X-rays, intravenous pyelography and ultrasound-guided procedures such as pleural tap and biopsy.</p></article>
+          <article class="panel"><h3>ENT &amp; endoscopy</h3><p>Rigid nasal endoscopy, laryngoscopy and voice box evaluation, plus ENT consultation and surgery with Dr. Rabia Malik.</p></article>
+          <article class="panel"><h3>Clinic laboratory</h3><p>An in-house laboratory for routine tests, so scans and blood work can happen in one visit.</p></article>
+        </div>
+        <div class="tabs" aria-label="Jump to a service">
+          <button>Fetal</button><button>3D/4D</button><button>Women’s</button><button>X-ray</button><button>ENT</button><button>Lab</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="act scan" id="scan" data-act="scan">
+      <div class="stick">
+        <div class="slot" data-slot="scan"></div>
+        <div class="scan-copy">
+          <h2>Meet your baby before you meet your baby.</h2>
+          <p>A 3D/4D scan turns sound waves into a living picture: your baby’s face, tiny hands and first movements, in real time.</p>
+          <ul>
+            <li>Performed and reported by a consultant radiologist</li>
+            <li>Usually done in the late second or early third trimester; we’ll suggest the best week for you</li>
+            <li>Pictures you can take home and share</li>
+          </ul>
+          <dust-button class="btn btn-gold lg" shader="dust/aurora" effect="hoverglow ripple shimmer" animated href="tel:+919115703666">Book a 3D/4D scan</dust-button>
+        </div>
+        <p class="cap">Shown: a real 3D ultrasound of an 11-week fetus, before facial detail is visible. Nevit Dilmen, NIH 3D, CC BY-SA 4.0</p>
+      </div>
+    </section>
+
+    <section class="act journey" id="journey" data-act="journey">
+      <div class="stick">
+        <h2>With you every trimester</h2>
+        <div class="week" aria-hidden="true"><b>6</b><span>weeks</span></div>
+        <div class="slot grab" data-slot="journey"></div>
+        <div class="panels">
+          <article class="panel"><small>Weeks 6–10</small><h3>Early pregnancy scan</h3><p>Confirms the heartbeat, number of babies and your due date.</p><em>By week 10, baby is a little smaller than a lychee.</em></article>
+          <article class="panel"><small>Weeks 11–14</small><h3>NT scan</h3><p>Early screening, often with a blood test, for chromosomal conditions.</p><em>By week 12, baby is about the size of a lime.</em></article>
+          <article class="panel"><small>Weeks 18–22</small><h3>Level II anomaly scan</h3><p>A detailed, organ-by-organ check of your baby’s development.</p><em>By week 20, baby is about as long as a banana, head to bottom.</em></article>
+          <article class="panel"><small>Weeks 28–36</small><h3>Growth &amp; Colour Doppler</h3><p>Growth, blood flow and amniotic fluid as you near delivery.</p><em>Time to get the basket ready.</em></article>
+        </div>
+        <div class="ruler" aria-hidden="true"><i></i></div>
+        <p class="note">Timings and sizes are a general guide. Your obstetrician will advise the right scans and weeks for you.</p>
+      </div>
+    </section>
+
+    <section class="doctors" id="doctors">
+      <svg class="contours" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+      <div class="wrap">
+        <h2 class="rise">Trained at top institutes. Here for Amritsar.</h2>
+        <article class="doc">
+          <figure class="rise"><img src="assets/img/dr-ankush-malik.jpg" alt="Dr. Ankush Malik" width="318" height="393" loading="lazy"></figure>
+          <div class="rise"><h3>Dr. Ankush Malik</h3><p class="role">Consultant Radiologist and Fetal Medicine Specialist</p>
+            <p class="deg">MBBS, MD (Radiodiagnosis). <span class="nb">FMF-UK</span> certified. Former Senior Resident, PGIMER Chandigarh.</p>
+            <ul><li>Advanced ultrasound &amp; imaging</li><li>Fetal imaging &amp; fetal medicine</li><li>3D/4D ultrasound</li><li>Prenatal anomaly scan</li><li>Interventional procedures (pleural tap, biopsy)</li></ul></div>
+        </article>
+        <article class="doc flip">
+          <figure class="rise"><img src="assets/img/dr-rabia-malik.jpg" alt="Dr. Rabia Malik" width="321" height="414" loading="lazy"></figure>
+          <div class="rise"><h3>Dr. Rabia Malik</h3><p class="role">Consultant ENT Specialist</p>
+            <p class="deg">MBBS, MS (ENT). Former Senior Resident, SGRD Vallah and GMC Amritsar.</p>
+            <ul><li>Diseases of ear, nose &amp; throat</li><li>Rigid endoscopic evaluation</li><li>Minor ENT procedures</li><li>Tonsillectomy, adenoidectomy, FESS, septoplasty</li></ul></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="slot" data-slot="visit"></div>
+      <div class="wrap">
+        <h2>Book your scan today.</h2>
+        <a class="phone" href="tel:+919115703666">91157-03666</a>
+        <div class="visit-grid">
+          <div class="contact">
+            <p>Pillar No. 46, Batala Road,<br>Amritsar, Punjab 143001</p>
+            <p><a href="mailto:prismadiagnostics@gmail.com">prismadiagnostics@gmail.com</a></p>
+          </div>
+          <div class="map"><iframe title="Map to Prisma Diagnostics, Batala Road, Amritsar" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Prisma+Diagnostics+Pillar+No+46+Batala+Road+Amritsar&output=embed"></iframe></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p><b>Prisma Diagnostics</b> Quality You Can Trust</p>
+      <p>Concept design &amp; development by <b>Martizo Media</b>, +91 77197 03227, December 2026</p>
+      <p class="small">3D fetus: “11 week fetal ultrasound” by Nevit Dilmen, NIH 3D Print Exchange, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, smoothed for display. Fruit, basket, microscope and studio lighting: <a href="https://polyhaven.com">Poly Haven</a> (CC0). Hand X-ray: <a href="https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg">Wikimedia Commons</a> (CC0). Other 3D models: Martizo Media, made in Blender. Photos and logo: Prisma Diagnostics.</p>
+    </div>
+  </footer>
+</body>
+</html>
